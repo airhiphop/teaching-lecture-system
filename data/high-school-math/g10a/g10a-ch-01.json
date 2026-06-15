@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "g10a-ch-01",
+    "title": "集合",
+    "subtitle": "必修第一册 第1章 集合",
+    "courseId": "high-school-math",
+    "volumeId": "g10a",
+    "type": "ch",
+    "version": 1
+  },
+  "pages": [],
+  "unifiedBlocks": [
+    {
+      "id": "block_1",
+      "type": "text",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "本节内容待整理。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

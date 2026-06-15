@@ -1,0 +1,2868 @@
+{
+  "meta": {
+    "id": "g10a-sec-01-01",
+    "title": "集合概念与表示",
+    "subtitle": "1.1",
+    "courseId": "high-school-math",
+    "volumeId": "g10a",
+    "type": "sec",
+    "version": 1
+  },
+  "pages": [
+    {
+      "title": "第 1 页",
+      "id": "page_ec2137cb49",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_9cd9e6d1dc",
+          "slot": "left",
+          "order": 0
+        },
+        {
+          "blockId": "block_25d671338f",
+          "slot": "left",
+          "order": 1
+        }
+      ],
+      "align": "center",
+      "valign": "top"
+    },
+    {
+      "title": "第 2 页",
+      "id": "page_c59f30cb6a",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_5f23331290",
+          "slot": "main",
+          "order": 0
+        }
+      ],
+      "align": "center",
+      "valign": "top"
+    },
+    {
+      "title": "第 3 页",
+      "id": "page_1bf1c19061",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_4a11b4a0f4",
+          "slot": "main",
+          "order": 0
+        }
+      ],
+      "align": "center",
+      "valign": "top"
+    },
+    {
+      "title": "第 4 页",
+      "id": "page_7baa01ddda",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_5e7ae1cf73",
+          "slot": "main",
+          "order": 0
+        },
+        {
+          "blockId": "block_d4527d9671",
+          "slot": "main",
+          "order": 1
+        }
+      ],
+      "align": "center",
+      "valign": "top"
+    },
+    {
+      "title": "第 5 页",
+      "id": "page_a997e28288",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_ff26a51ebc",
+          "slot": "main",
+          "order": 0
+        }
+      ],
+      "align": "center",
+      "valign": "top"
+    },
+    {
+      "title": "第 6 页",
+      "id": "page_bc516d01f7",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_5fe6822d65",
+          "slot": "main",
+          "order": 0
+        },
+        {
+          "blockId": "block_2346a02131",
+          "slot": "main",
+          "order": 1
+        }
+      ],
+      "align": "center",
+      "valign": "top"
+    },
+    {
+      "title": "第 7 页",
+      "id": "page_76e13aa716",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_4a463d51f9",
+          "slot": "main",
+          "order": 0
+        },
+        {
+          "blockId": "block_42d20331e6",
+          "slot": "main",
+          "order": 1
+        }
+      ],
+      "align": "center",
+      "valign": "top"
+    },
+    {
+      "title": "第 8 页",
+      "id": "page_bc795119d0",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_7ff36ed64f",
+          "slot": "main",
+          "order": 0
+        }
+      ],
+      "align": "center",
+      "valign": "top"
+    },
+    {
+      "title": "第 9 页",
+      "id": "page_3881524413",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_10e060d8fb",
+          "slot": "main",
+          "order": 0
+        }
+      ],
+      "align": "center",
+      "valign": "top"
+    },
+    {
+      "title": "第 10 页",
+      "id": "page_0fa8e851a9",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_1a79bb96f2",
+          "slot": "main",
+          "order": 0
+        }
+      ],
+      "align": "center",
+      "valign": "top"
+    },
+    {
+      "title": "第 11 页",
+      "id": "page_7fddaa1d29",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_11f6192425",
+          "slot": "main",
+          "order": 0
+        }
+      ],
+      "align": "center",
+      "valign": "top"
+    },
+    {
+      "title": "第 12 页",
+      "id": "page_f907d3b88b",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_777732a384",
+          "slot": "main",
+          "order": 0
+        },
+        {
+          "blockId": "block_05e13d9e54",
+          "slot": "main",
+          "order": 1
+        }
+      ],
+      "align": "center",
+      "valign": "top"
+    },
+    {
+      "title": "第 13 页",
+      "id": "page_f84f5739bb",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_e4b88d9d32",
+          "slot": "main",
+          "order": 0
+        }
+      ],
+      "align": "center",
+      "valign": "top"
+    },
+    {
+      "title": "第 14 页",
+      "id": "page_1b2f3af943",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_d5d3be0321",
+          "slot": "main",
+          "order": 0
+        }
+      ],
+      "align": "center",
+      "valign": "top"
+    },
+    {
+      "title": "第 15 页",
+      "id": "page_4984800ad5",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_8a1465f4df",
+          "slot": "main",
+          "order": 0
+        }
+      ],
+      "align": "center",
+      "valign": "top"
+    },
+    {
+      "title": "第 16 页",
+      "id": "page_ebdc8d2044",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_71dddd818b",
+          "slot": "main",
+          "order": 0
+        }
+      ],
+      "align": "center",
+      "valign": "top"
+    }
+  ],
+  "unifiedBlocks": [
+    {
+      "id": "block_9cd9e6d1dc",
+      "type": "definition",
+      "title": "集合与元素",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "一般地，一定范围内某些 dot(确定的)、dot(不同的) 对象的全体组成一个 emph(集合)。集合中的每一个对象称为该集合的 emph(元素)。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_25d671338f",
+      "type": "warning",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": [
+                "确定的是指可以判定对象是否符合要求，且没有争议。"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_5f23331290",
+      "type": "example",
+      "title": "判断对象能否组成集合",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "下列说法正确的是($\\quad$) "
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "choices",
+              "columns": "auto",
+              "items": [
+                {
+                  "label": "A",
+                  "text": "我校很喜欢足球的同学能组成一个集合"
+                },
+                {
+                  "label": "B",
+                  "text": "联合国安理会常任理事国能组成一个集合"
+                },
+                {
+                  "label": "C",
+                  "text": "数 $1,0,5,\\dfrac{2}{3},\\dfrac{3}{7},\\dfrac{6}{9},\\dfrac{4}{5}$ 组成的集合中有 $7$ 个元素"
+                },
+                {
+                  "label": "D",
+                  "text": "由不大于 $4$ 的自然数组成的集合的所有元素为 $1,2,3,4$"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "attachments": [
+        {
+          "id": "answer_example_1_1",
+          "type": "answer",
+          "title": "答案与解析",
+          "defaultCollapsed": true,
+          "children": [
+            {
+              "type": "row",
+              "layout": "stack",
+              "gap": "normal",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "B"
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "layout": "stack",
+              "gap": "normal",
+              "items": [
+                {
+                  "type": "choices",
+                  "columns": "auto",
+                  "items": [
+                    {
+                      "label": "A",
+                      "text": "“很喜欢足球”无法确定"
+                    },
+                    {
+                      "label": "B",
+                      "text": "安理会常任理事国是可以确定的"
+                    },
+                    {
+                      "label": "C",
+                      "text": "$\\dfrac{2}{3}$ 和 $\\dfrac{6}{9}$ 是相同的元素"
+                    },
+                    {
+                      "label": "D",
+                      "text": "自然数包含 $0$"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_4a11b4a0f4",
+      "type": "definition",
+      "title": "集合、元素的及关系表示",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": [
+                "一般地，集合使用大写字母 $A$、$B$、$C$ 等来表示，元素使用小写字母 $a$、$b$、$c$ 等来表示。",
+                "如果 $a$ 是 $A$ 的元素，就记作",
+                "$$ a\\in A $$",
+                "读作“元素 $a$ 属于集合 $A$”，如果 $a$ 不是 $A$ 的元素，就记作",
+                "$$ a\\notin A $$",
+                "读作“元素 $a$ 不属于集合 $A$”。"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_5e7ae1cf73",
+      "type": "definition",
+      "title": "常用数集的符号表示",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "table",
+              "table": {
+                "columns": [
+                  {
+                    "id": "c1",
+                    "align": "center"
+                  },
+                  {
+                    "id": "c2",
+                    "align": "center"
+                  }
+                ],
+                "rows": [
+                  {
+                    "id": "r-header",
+                    "align": "center",
+                    "valign": "middle",
+                    "background": "blue",
+                    "fontStyle": "bold"
+                  },
+                  {
+                    "id": "r1",
+                    "align": "center",
+                    "valign": "middle"
+                  },
+                  {
+                    "id": "r2",
+                    "align": "center",
+                    "valign": "middle"
+                  },
+                  {
+                    "id": "r3",
+                    "align": "center",
+                    "valign": "middle"
+                  },
+                  {
+                    "id": "r4",
+                    "align": "center",
+                    "valign": "middle"
+                  },
+                  {
+                    "id": "r5",
+                    "align": "center",
+                    "valign": "middle"
+                  }
+                ],
+                "cells": [
+                  {
+                    "id": "cell-r-header-c1",
+                    "row": "r-header",
+                    "column": "c1",
+                    "background": "blue",
+                    "fontStyle": "bold",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "符号"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r-header-c2",
+                    "row": "r-header",
+                    "column": "c2",
+                    "background": "blue",
+                    "fontStyle": "bold",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "含义"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r1-c1",
+                    "row": "r1",
+                    "column": "c1",
+                    "align": "center",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$\\mathbf{N}$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r1-c2",
+                    "row": "r1",
+                    "column": "c2",
+                    "align": "center",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "自然数集"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r2-c1",
+                    "row": "r2",
+                    "column": "c1",
+                    "align": "center",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$\\mathbf{N}_+$ 或 $\\mathbf{N}^*$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r2-c2",
+                    "row": "r2",
+                    "column": "c2",
+                    "align": "center",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "正整数集"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r3-c1",
+                    "row": "r3",
+                    "column": "c1",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$\\mathbf{Z}$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r3-c2",
+                    "row": "r3",
+                    "column": "c2",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "整数集"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r4-c1",
+                    "row": "r4",
+                    "column": "c1",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$\\mathbf{Q}$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r4-c2",
+                    "row": "r4",
+                    "column": "c2",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "有理数集"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r5-c1",
+                    "row": "r5",
+                    "column": "c1",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$\\mathbf{R}$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r5-c2",
+                    "row": "r5",
+                    "column": "c2",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "实数集"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_d4527d9671",
+      "type": "tip",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "数集使用的是正体 $\\mathbf{N}$，变量是斜体 $N$，注意区分。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_ff26a51ebc",
+      "type": "example",
+      "title": "判断元素与集合的关系",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "下列关系：① $\\dfrac{1}{3}\\in \\mathbf{Q}$，② $\\sqrt{3}\\notin \\mathbf{R}$，③ $0\\in \\mathbf{N}^{*}$，④ $\\pi\\in \\mathbf{Z}$ 中正确的个数是($\\quad$)"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "choices",
+              "columns": "auto",
+              "items": [
+                {
+                  "label": "A",
+                  "text": "$1$"
+                },
+                {
+                  "label": "B",
+                  "text": "$2$"
+                },
+                {
+                  "label": "C",
+                  "text": "$3$"
+                },
+                {
+                  "label": "D",
+                  "text": "$4$"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "attachments": [
+        {
+          "id": "answer_example_1_2",
+          "type": "answer",
+          "title": "解答",
+          "defaultCollapsed": true,
+          "children": [
+            {
+              "type": "row",
+              "layout": "stack",
+              "gap": "normal",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "A"
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "layout": "stack",
+              "gap": "normal",
+              "items": [
+                {
+                  "type": "choices",
+                  "columns": "auto",
+                  "items": [
+                    {
+                      "label": "A",
+                      "text": "$\\dfrac{1}{3}$ 是有理数，正确。"
+                    },
+                    {
+                      "label": "B",
+                      "text": "$\\sqrt{3}$ 是实数，错误。"
+                    },
+                    {
+                      "label": "C",
+                      "text": "$0$ 不是正整数，错误。"
+                    },
+                    {
+                      "label": "D",
+                      "text": "$\\pi$ 不是整数，错误。"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_5fe6822d65",
+      "type": "definition",
+      "title": "集合的列举法",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": [
+                "将集合的元素一一列举出来，并置于花括号“$\\set{\\quad}$”内",
+                "例如 $\\set{北京, 天津, 上海, 重庆}$，$\\set{y, o, u, n, g}$",
+                "用这种方法表示集合，元素之间要用逗号分隔，但列举时与元素的次序无关。"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_2346a02131",
+      "type": "tip",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "列举法一般在集合元素较少的时候使用。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_4a463d51f9",
+      "type": "definition",
+      "title": "集合的描述法",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": [
+                "将集合的所有元素都具有的性质（满足的条件）表示出来，写成",
+                "$$ \\set{x}{p(x)} $$",
+                "的形式，如：$\\set{x}{x是中国的直辖市}$，$\\set{x}{x<-3, x\\in\\mathbf{R}}$。"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_42d20331e6",
+      "type": "warning",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "描述法是高中数学集合最主要的使用方法，必须熟练掌握。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_7ff36ed64f",
+      "type": "example",
+      "title": "集合的表示方法",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "集合 $\\set{x\\in \\mathbf{N}^{*}}{x-3<2}$ 的另一种表示法是($\\quad$)"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "choices",
+              "columns": "auto",
+              "items": [
+                {
+                  "label": "A",
+                  "text": "$\\set{0,1,2,3,4}$"
+                },
+                {
+                  "label": "B",
+                  "text": "$\\set{1,2,3,4}$"
+                },
+                {
+                  "label": "C",
+                  "text": "$\\set{0,1,2,3}$"
+                },
+                {
+                  "label": "D",
+                  "text": "$\\set{1,2,3,4,5}$"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "attachments": [
+        {
+          "id": "answer_example_1_3",
+          "type": "answer",
+          "title": "解答",
+          "defaultCollapsed": true,
+          "children": [
+            {
+              "type": "row",
+              "layout": "stack",
+              "gap": "normal",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "B"
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "layout": "stack",
+              "gap": "normal",
+              "items": [
+                {
+                  "type": "text",
+                  "text": [
+                    "由 $x-3<2$，得 $x<5$。",
+                    "又因为 $x\\in \\mathbf{N}^{*}$，所以 $x$ 为正整数。",
+                    "因此 $x$ 可以取 $1,2,3,4$，集合为 $\\set{1,2,3,4}$。"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_10e060d8fb",
+      "type": "example",
+      "title": "正确理解描述法的含义",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "已知集合 $P=\\set{x}{x=2k,k\\in \\mathbf{Z}}$，$Q=\\set{x}{x=2k+1,k\\in \\mathbf{Z}}$，$M=\\set{x}{x=4k+1,k\\in \\mathbf{Z}}$，且 $a\\in P$，$b\\in Q$，则($\\quad$)"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "choices",
+              "columns": "auto",
+              "items": [
+                {
+                  "label": "A",
+                  "text": "$a+b\\in M$"
+                },
+                {
+                  "label": "B",
+                  "text": "$a+b\\in Q$"
+                },
+                {
+                  "label": "C",
+                  "text": "$a-b\\in P$"
+                },
+                {
+                  "label": "D",
+                  "text": "$a\\cdot b\\in Q$"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "attachments": [
+        {
+          "id": "answer_example_1_4",
+          "type": "answer",
+          "title": "解答",
+          "defaultCollapsed": true,
+          "children": [
+            {
+              "type": "row",
+              "layout": "stack",
+              "gap": "normal",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "B"
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "layout": "stack",
+              "gap": "normal",
+              "items": [
+                {
+                  "type": "text",
+                  "text": [
+                    "$P=\\set{\\cdots, -4, -2, 0, 2, 4, \\cdots}$，$Q=\\set{\\cdots, -5, -3, -1, 1, 3, 5 \\cdots}$，$M=\\set{\\cdots, -7, -3, 1, 5, 9 \\cdots}$",
+                    "不难看出，$P$ 是偶数集合，$Q$ 是奇数集合，$M$ 是部分奇数集合"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "layout": "stack",
+              "gap": "normal",
+              "items": [
+                {
+                  "type": "choices",
+                  "columns": "auto",
+                  "items": [
+                    {
+                      "label": "A",
+                      "text": "不一定成立，例如 $a=-2$，$b=1$"
+                    },
+                    {
+                      "label": "B",
+                      "text": "一定成立，因为偶数与奇数的和一定是奇数"
+                    },
+                    {
+                      "label": "C",
+                      "text": "一定不成立，因为偶数减去奇数一定是奇数"
+                    },
+                    {
+                      "label": "D",
+                      "text": "一定不成立，因为偶数乘以奇数一定是偶数"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_1a79bb96f2",
+      "type": "definition",
+      "title": "相等集合",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": [
+                "如果两个集合所含的元素完全相同（即 $A$ 中的元素都是 $B$ 的元素，$B$ 中的元素也都是 $A$ 的元素），那么称这两个集合 ==相等==。例如",
+                "$\\set{北京, 上海, 重庆, 天津}=\\set{天津, 北京, 上海, 重庆}$"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_11f6192425",
+      "type": "example",
+      "title": "根据集合相等关系进行计算",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "已知 $a\\in \\mathbf{R}$，$b\\in \\mathbf{R}$，若集合 $\\set{a,\\dfrac{b}{a},1}=\\set{a^2,a-b,0}$，则 $a^{2019}+b^{2019}$ 的值为($\\quad$)"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "choices",
+              "columns": "auto",
+              "items": [
+                {
+                  "label": "A",
+                  "text": "$-2$"
+                },
+                {
+                  "label": "B",
+                  "text": "$-1$"
+                },
+                {
+                  "label": "C",
+                  "text": "$1$"
+                },
+                {
+                  "label": "D",
+                  "text": "$2$"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "attachments": [
+        {
+          "id": "answer_example_1_5",
+          "type": "answer",
+          "title": "解答",
+          "defaultCollapsed": true,
+          "children": [
+            {
+              "type": "row",
+              "layout": "stack",
+              "gap": "normal",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "B"
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "layout": "stack",
+              "gap": "normal",
+              "items": [
+                {
+                  "type": "text",
+                  "text": [
+                    "$0\\in \\set{a, \\dfrac{b}{a}, 1}$，$a\\neq 0$，$\\therefore b=0$",
+                    "$\\therefore \\set{a, 0, 1}=\\set{a^2, a, 0}$",
+                    "$0=0$，$a=a$，$a^2=1$，$\\therefore a=\\pm 1$",
+                    "又因为集合中元素都是不同的，$\\therefore a=-1$",
+                    "$\\therefore a^{2019}+b^{2019}=-1^{2019}+0^{2019}=-1+0=-1$"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_777732a384",
+      "type": "definition",
+      "title": "空集",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": [
+                "我们把不含任何元素的集合称为 ==空集==，记作 $\\emptyset$。"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_05e13d9e54",
+      "type": "warning",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "空集是后续分类讨论的一个非常重要的点，请注意。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_e4b88d9d32",
+      "type": "example",
+      "title": "空集的概念",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "已知集合 $A=\\set{x}{ax^2-3x+2=0,x\\in \\mathbf{R},a\\in \\mathbf{R}}$。"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "parts",
+              "columns": 1,
+              "labelStyle": "(1)",
+              "items": [
+                {
+                  "id": "part_1_1",
+                  "label": "1",
+                  "children": [
+                    {
+                      "type": "row",
+                      "layout": "stack",
+                      "gap": "normal",
+                      "items": [
+                        {
+                          "type": "text",
+                          "text": "若 $A$ 是空集，求 $a$ 的取值范围；"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "part_1_2",
+                  "label": "2",
+                  "children": [
+                    {
+                      "type": "row",
+                      "layout": "stack",
+                      "gap": "normal",
+                      "items": [
+                        {
+                          "type": "text",
+                          "text": "若 $A$ 中只有一个元素，求集合 $A$。"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "attachments": [
+        {
+          "id": "answer_example_1_6",
+          "type": "answer",
+          "title": "解答",
+          "defaultCollapsed": true,
+          "children": [
+            {
+              "type": "row",
+              "layout": "stack",
+              "gap": "normal",
+              "items": [
+                {
+                  "type": "parts",
+                  "columns": 1,
+                  "labelStyle": "(1)",
+                  "items": [
+                    {
+                      "id": "part_1_1",
+                      "label": "1",
+                      "children": [
+                        {
+                          "type": "row",
+                          "layout": "stack",
+                          "gap": "normal",
+                          "items": [
+                            {
+                              "type": "text",
+                              "text": "$a>\\dfrac{9}{8}$"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "part_1_2",
+                      "label": "2",
+                      "children": [
+                        {
+                          "type": "row",
+                          "layout": "stack",
+                          "gap": "normal",
+                          "items": [
+                            {
+                              "type": "text",
+                              "text": [
+                                "$a=0$ 时，$A=\\set{\\dfrac{2}{3}}$；",
+                                "$a=\\dfrac{9}{8}$ 时，$A=\\set{\\dfrac{4}{3}}$。"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "layout": "stack",
+              "gap": "normal",
+              "items": [
+                {
+                  "type": "parts",
+                  "columns": 1,
+                  "labelStyle": "(1)",
+                  "items": [
+                    {
+                      "id": "part_1_1",
+                      "label": "1",
+                      "children": [
+                        {
+                          "type": "row",
+                          "layout": "stack",
+                          "gap": "normal",
+                          "items": [
+                            {
+                              "type": "text",
+                              "text": [
+                                "$1^\\circ~$ 当 $a=0$ 时，$x=\\dfrac{2}{3}$，集合不是空集；",
+                                "$2^\\circ~$ 当 $a\\neq 0$ 时，$\\Delta=9-8a<0$，$\\therefore a>\\dfrac{9}{8}$。"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "part_1_2",
+                      "label": "2",
+                      "children": [
+                        {
+                          "type": "row",
+                          "layout": "stack",
+                          "gap": "normal",
+                          "items": [
+                            {
+                              "type": "text",
+                              "text": [
+                                "$1^\\circ~$ $a=0$ 时，$A=\\set{\\dfrac{2}{3}}$；",
+                                "$2^\\circ~$ $a\\neq 0$ 时，$\\Delta=9-8a=0$，$a=\\dfrac{9}{8}$，$A=\\set{\\dfrac{4}{3}}$。"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_d5d3be0321",
+      "type": "definition",
+      "title": "有限集与无限集",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "一般地，含有有限个元素的集合称为 emph(有限集)，含有无限个元素的集合称为 emph(无限集)。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_8a1465f4df",
+      "type": "example",
+      "title": "集合的分类",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "下列集合中有无数个元素的是($\\quad$)"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "choices",
+              "columns": "auto",
+              "items": [
+                {
+                  "label": "A",
+                  "text": "$\\set{x\\in \\mathbf{N}}{\\dfrac{4}{x}\\in \\mathbf{N}}$"
+                },
+                {
+                  "label": "B",
+                  "text": "$\\set{x\\in \\mathbf{Z}}{\\dfrac{4}{x}\\in \\mathbf{N}}$"
+                },
+                {
+                  "label": "C",
+                  "text": "$\\set{x\\in \\mathbf{N}}{\\dfrac{4}{x}\\in \\mathbf{Z}}$"
+                },
+                {
+                  "label": "D",
+                  "text": "$\\set{x\\in \\mathbf{Q}}{\\dfrac{4}{x}\\in \\mathbf{N}}$"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "attachments": [
+        {
+          "id": "answer_example_1_7",
+          "type": "answer",
+          "title": "解答",
+          "defaultCollapsed": true,
+          "children": [
+            {
+              "type": "row",
+              "layout": "stack",
+              "gap": "normal",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "D"
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "layout": "stack",
+              "gap": "normal",
+              "items": [
+                {
+                  "type": "choices",
+                  "columns": "auto",
+                  "items": [
+                    {
+                      "label": "A",
+                      "text": "$x\\in \\mathbf{N}$，且 $\\dfrac{4}{x}\\in \\mathbf{N}$，所以 $x$ 只能取 $1,2,4$，有限。"
+                    },
+                    {
+                      "label": "B",
+                      "text": "$x\\in \\mathbf{Z}$，且 $\\dfrac{4}{x}\\in \\mathbf{N}$，所以 $x$ 只能取 $1,2,4$，有限。"
+                    },
+                    {
+                      "label": "C",
+                      "text": "$x\\in \\mathbf{N}$，且 $\\dfrac{4}{x}\\in \\mathbf{Z}$，所以 $x$ 只能取 $1,2,4$，有限。"
+                    },
+                    {
+                      "label": "D",
+                      "text": "$x\\in \\mathbf{Q}$，且 $\\dfrac{4}{x}\\in \\mathbf{N}$。令 $\\dfrac{4}{x}=n$，其中 $n\\in \\mathbf{N}^{*}$，则 $x=\\dfrac{4}{n}$，无数个。"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_71dddd818b",
+      "type": "practice",
+      "title": "课堂练习",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "23-24高一上·江苏无锡·阶段检测"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "下列说法中，能构成集合的是($\\quad$)"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "choices",
+                      "columns": "auto",
+                      "items": [
+                        {
+                          "label": "A",
+                          "text": "无限接近 $0$ 的实数"
+                        },
+                        {
+                          "label": "B",
+                          "text": "中国最美乡村"
+                        },
+                        {
+                          "label": "C",
+                          "text": "高一（2）班成绩优秀的学生"
+                        },
+                        {
+                          "label": "D",
+                          "text": "2022 年度国内 GDP 超过 $1$ 万亿的地级市"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "25-26高一上·江苏泰州·阶段检测"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "下列各项中表示同一集合的是($\\quad$)"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "choices",
+                      "columns": "auto",
+                      "items": [
+                        {
+                          "label": "A",
+                          "text": "$P=\\set{(-3,1)},Q=\\set{(1,-3)}$"
+                        },
+                        {
+                          "label": "B",
+                          "text": "$P=\\set{-3,1},Q=\\set{1,-3}$"
+                        },
+                        {
+                          "label": "C",
+                          "text": "$P=\\set{(x,y)}{x^2-2y=1},Q=\\set{y}{x^2-2y=1}$"
+                        },
+                        {
+                          "label": "D",
+                          "text": "$P=\\set{(-3,1)},Q=\\set{-3,1}$"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "25-26高一上·江苏苏州·阶段检测"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "给出下列关系：① $\\dfrac{1}{2}\\in \\mathbf{R}$；② $2\\in \\mathbf{Z}$；③ $-1\\notin \\mathbf{N}^{*}$；④ $\\abs{-\\sqrt{3}}\\in \\mathbf{Q}$，其中正确的个数为($\\quad$)"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "choices",
+                      "columns": "auto",
+                      "items": [
+                        {
+                          "label": "A",
+                          "text": "$1$"
+                        },
+                        {
+                          "label": "B",
+                          "text": "$2$"
+                        },
+                        {
+                          "label": "C",
+                          "text": "$3$"
+                        },
+                        {
+                          "label": "D",
+                          "text": "$4$"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "25-26高一上·江苏南京·阶段检测"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "已知集合 $A=\\set{(x,y)}{x^2+y^2\\le 2,x\\in \\mathbf{N},y\\in \\mathbf{N}}$，则 $A$ 中元素的个数为($\\quad$)"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "choices",
+                      "columns": "auto",
+                      "items": [
+                        {
+                          "label": "A",
+                          "text": "$1$"
+                        },
+                        {
+                          "label": "B",
+                          "text": "$2$"
+                        },
+                        {
+                          "label": "C",
+                          "text": "$3$"
+                        },
+                        {
+                          "label": "D",
+                          "text": "$4$"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "20-21高一上·江苏苏州·期中"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "已知集合 $A=\\set{1,2}$，集合 $B=\\set{a,b}$，若 $A=B$，则 $\\dfrac{a}{b}=(\\quad)$"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "choices",
+                      "columns": "auto",
+                      "items": [
+                        {
+                          "label": "A",
+                          "text": "$\\dfrac{1}{2}$"
+                        },
+                        {
+                          "label": "B",
+                          "text": "$2$"
+                        },
+                        {
+                          "label": "C",
+                          "text": "$1$ 或 $2$"
+                        },
+                        {
+                          "label": "D",
+                          "text": "$\\dfrac{1}{2}$ 或 $2$"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "20-21高一上·全国·课后作业"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "下列集合中，结果是空集的是($\\quad$)"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "choices",
+                      "columns": "auto",
+                      "items": [
+                        {
+                          "label": "A",
+                          "text": "$\\set{x\\in \\mathbf{R}}{x^2-1=0}$"
+                        },
+                        {
+                          "label": "B",
+                          "text": "$\\set{x}{x>6\\text{ 或 }x<1}$"
+                        },
+                        {
+                          "label": "C",
+                          "text": "$\\set{(x,y)}{x^2+y^2=0}$"
+                        },
+                        {
+                          "label": "D",
+                          "text": "$\\set{x}{x>6\\text{ 且 }x<1}$"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "16-17高二下·山西朔州·期末"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "已知 $x$，$y$，$z$ 为非零实数，代数式 $\\dfrac{x}{\\abs{x}}+\\dfrac{y}{\\abs{y}}+\\dfrac{z}{\\abs{z}}+\\dfrac{xyz}{\\abs{xyz}}$ 的值所组成的集合是 $M$，则下列判断正确的是($\\quad$)"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "choices",
+                      "columns": "auto",
+                      "items": [
+                        {
+                          "label": "A",
+                          "text": "$4\\in M$"
+                        },
+                        {
+                          "label": "B",
+                          "text": "$2\\in M$"
+                        },
+                        {
+                          "label": "C",
+                          "text": "$0\\notin M$"
+                        },
+                        {
+                          "label": "D",
+                          "text": "$-4\\notin M$"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "19-20高一·全国·课后作业"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "已知集合 $A=\\set{a,\\abs{a},a-2}$，若 $2\\in A$，则实数 $a$ 的值为($\\quad$)"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "choices",
+                      "columns": "auto",
+                      "items": [
+                        {
+                          "label": "A",
+                          "text": "$\\pm 2$ 或 $4$"
+                        },
+                        {
+                          "label": "B",
+                          "text": "$2$"
+                        },
+                        {
+                          "label": "C",
+                          "text": "$-2$"
+                        },
+                        {
+                          "label": "D",
+                          "text": "$4$"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "2025·河南新乡·三模"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "（多选）已知非空数集 $M$ 具有如下性质：① 若 $x,y\\in M$，则 $\\dfrac{x}{y}\\in M$；② 若 $x,y\\in M$，则 $x+y\\in M$。下列说法中正确的有($\\quad$)"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "choices",
+                      "columns": "auto",
+                      "items": [
+                        {
+                          "label": "A",
+                          "text": "$-1\\in M$"
+                        },
+                        {
+                          "label": "B",
+                          "text": "$2025\\in M$"
+                        },
+                        {
+                          "label": "C",
+                          "text": "若 $x,y\\in M$，则 $xy\\in M$"
+                        },
+                        {
+                          "label": "D",
+                          "text": "若 $x,y\\in M$，则 $x-y\\in M$"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "23-24高一上·江苏常州·阶段检测"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "（多选）下列四个命题中正确的是($\\quad$)"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "choices",
+                      "columns": "auto",
+                      "items": [
+                        {
+                          "label": "A",
+                          "text": "方程 $\\sqrt{x-2}+\\abs{y+2}=0$ 的解集为 $\\set{(2,-2)}$"
+                        },
+                        {
+                          "label": "B",
+                          "text": "由 $\\dfrac{\\abs{a}}{a}+\\dfrac{\\abs{b}}{b}(a,b\\in \\mathbf{R})$ 所确定的实数集合为 $\\set{-2,0,2}$"
+                        },
+                        {
+                          "label": "C",
+                          "text": "集合 $\\set{(x,y)}{3x+2y=16,x\\in \\mathbf{N},y\\in \\mathbf{N}}$ 可以化简为 $\\set{(0,8),(2,5),(4,2)}$"
+                        },
+                        {
+                          "label": "D",
+                          "text": "$A=\\set{a}{\\dfrac{6}{3-a}\\in \\mathbf{N},a\\in \\mathbf{Z}}$ 中含有三个元素"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "23-24高一上·江苏盐城·阶段检测"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "（多选）已知集合 $A=\\set{a-2,2a^2+5a,1+2a}$，$-3\\in A$，则 $a$ 的值为($\\quad$)"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "choices",
+                      "columns": "auto",
+                      "items": [
+                        {
+                          "label": "A",
+                          "text": "$-1$"
+                        },
+                        {
+                          "label": "B",
+                          "text": "$-\\dfrac{3}{2}$"
+                        },
+                        {
+                          "label": "C",
+                          "text": "$1$"
+                        },
+                        {
+                          "label": "D",
+                          "text": "$-2$"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "2024高三·全国·专题练习"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "（多选）下列说法正确的是($\\quad$)"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "choices",
+                      "columns": "auto",
+                      "items": [
+                        {
+                          "label": "A",
+                          "text": "由 $1,2,3$ 组成的集合可表示为 $\\set{1,2,3}$ 或 $\\set{3,2,1}$"
+                        },
+                        {
+                          "label": "B",
+                          "text": "$\\emptyset$ 与 $\\set{0}$ 是同一个集合"
+                        },
+                        {
+                          "label": "C",
+                          "text": "集合 $\\set{x}{y=x^2-1}$ 与集合 $\\set{y}{y=x^2-1}$ 是同一个集合"
+                        },
+                        {
+                          "label": "D",
+                          "text": "集合 $\\set{x}{x^2+5x+6=0}$ 与集合 $\\set{-2,-3}$ 是同一个集合"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "23-24高一上·江苏南通·阶段检测"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "（多选）下列四个命题中正确的是($\\quad$)"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "choices",
+                      "columns": "auto",
+                      "items": [
+                        {
+                          "label": "A",
+                          "text": "由 $\\dfrac{\\abs{a}}{a}+\\dfrac{\\abs{b}}{b}+\\dfrac{\\abs{c}}{c}(a,b,c\\in \\mathbf{R})$ 所确定的实数集合为 $\\set{-3,-2,-1,1,2,3}$"
+                        },
+                        {
+                          "label": "B",
+                          "text": "同时满足 $\\begin{cases}2x+4>0,\\\\1+x\\ge 2x-1\\end{cases}$ 的整数解的集合为 $\\set{-1,0,1,2}$"
+                        },
+                        {
+                          "label": "C",
+                          "text": "集合 $\\set{(x,y)}{3x+2y=16,x\\in \\mathbf{N},y\\in \\mathbf{N}}$ 可以化简为 $\\set{(0,8),(2,5),(4,2)}$"
+                        },
+                        {
+                          "label": "D",
+                          "text": "$A=\\set{a}{\\dfrac{6}{3-a}\\in \\mathbf{N},a\\in \\mathbf{Z}}$ 中含有三个元素"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "24-25高一上·上海·课前预习"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "下列所给对象不能组成集合的是______。"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "parts",
+                      "columns": 1,
+                      "labelStyle": "(1)",
+                      "items": [
+                        {
+                          "id": "part_1_1",
+                          "label": "1",
+                          "children": [
+                            {
+                              "type": "row",
+                              "layout": "stack",
+                              "gap": "normal",
+                              "items": [
+                                {
+                                  "type": "text",
+                                  "text": "高一数学课本中所有的难题；"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "part_1_2",
+                          "label": "2",
+                          "children": [
+                            {
+                              "type": "row",
+                              "layout": "stack",
+                              "gap": "normal",
+                              "items": [
+                                {
+                                  "type": "text",
+                                  "text": "某班 $16$ 岁以下的学生；"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "part_1_3",
+                          "label": "3",
+                          "children": [
+                            {
+                              "type": "row",
+                              "layout": "stack",
+                              "gap": "normal",
+                              "items": [
+                                {
+                                  "type": "text",
+                                  "text": "某中学的大个子；"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "part_1_4",
+                          "label": "4",
+                          "children": [
+                            {
+                              "type": "row",
+                              "layout": "stack",
+                              "gap": "normal",
+                              "items": [
+                                {
+                                  "type": "text",
+                                  "text": "某学校身高超过 $1.80$ 米的学生。"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "23-24高一上·云南曲靖·阶段检测"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "group",
+                      "children": [
+                        {
+                          "type": "row",
+                          "layout": "stack",
+                          "gap": "normal",
+                          "items": [
+                            {
+                              "type": "text",
+                              "text": "用描述法表示图中的阴影部分（不含边界）可以是______。"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "row",
+                          "layout": "stack",
+                          "gap": "normal",
+                          "items": [
+                            {
+                              "type": "image",
+                              "src": "/images/5baa3c04-199d-4194-8db7-7c9b3db7d737.svg",
+                              "width": "150px",
+                              "caption": false
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "25-26高一上·江苏南通·阶段检测"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "已知集合 $A=\\set{x}{(x-m)(x^2-3x+2)=0}$ 的所有元素之和为 $3$，则实数 $m=$______。"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "19-20高一·全国·课后作业"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "集合 $A=\\set{x}{x=3n+1,n\\in \\mathbf{Z}}$，$B=\\set{x}{x=3n+2,n\\in \\mathbf{Z}}$，$M=\\set{x}{x=6n+3,n\\in \\mathbf{Z}}$。"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "parts",
+                      "columns": 1,
+                      "labelStyle": "(1)",
+                      "items": [
+                        {
+                          "id": "part_1_1",
+                          "label": "1",
+                          "children": [
+                            {
+                              "type": "row",
+                              "layout": "stack",
+                              "gap": "normal",
+                              "items": [
+                                {
+                                  "type": "text",
+                                  "text": "若 $m\\in M$，则是否存在 $a\\in A$，$b\\in B$，使 $m=a+b$ 成立？"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "part_1_2",
+                          "label": "2",
+                          "children": [
+                            {
+                              "type": "row",
+                              "layout": "stack",
+                              "gap": "normal",
+                              "items": [
+                                {
+                                  "type": "text",
+                                  "text": "对于任意 $a\\in A$，$b\\in B$，是否一定存在 $m\\in M$，使 $a+b=m$，证明你的结论。"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "space",
+                      "height": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "23-24高一上·江苏镇江·阶段检测"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "已知集合 $A$ 中的元素全为实数，且满足：若 $a\\in A$，则 $\\dfrac{1+a}{1-a}\\in A$。"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "parts",
+                      "columns": 1,
+                      "labelStyle": "(1)",
+                      "items": [
+                        {
+                          "id": "part_1_1",
+                          "label": "1",
+                          "children": [
+                            {
+                              "type": "row",
+                              "layout": "stack",
+                              "gap": "normal",
+                              "items": [
+                                {
+                                  "type": "text",
+                                  "text": "若 $a=-3$，求出 $A$ 中其他所有元素。"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "part_1_2",
+                          "label": "2",
+                          "children": [
+                            {
+                              "type": "row",
+                              "layout": "stack",
+                              "gap": "normal",
+                              "items": [
+                                {
+                                  "type": "text",
+                                  "text": "$0$ 是不是集合 $A$ 中的元素？请你取一个实数 $a\\in A(a\\ne -3)$，再求出 $A$ 中的元素。"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "space",
+                      "height": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "21-22高一上·江苏淮安·阶段检测"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "已知集合 $A=\\set{x}{x=m+n\\sqrt{3},m^2-3n^2=1,m,n\\in \\mathbf{Z}}$。"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "parts",
+                      "columns": 1,
+                      "labelStyle": "(1)",
+                      "items": [
+                        {
+                          "id": "part_1_1",
+                          "label": "1",
+                          "children": [
+                            {
+                              "type": "row",
+                              "layout": "stack",
+                              "gap": "normal",
+                              "items": [
+                                {
+                                  "type": "text",
+                                  "text": "判断 $(\\sqrt{2}+\\sqrt{6})^2$ 是否为 $A$ 中元素；"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "part_1_2",
+                          "label": "2",
+                          "children": [
+                            {
+                              "type": "row",
+                              "layout": "stack",
+                              "gap": "normal",
+                              "items": [
+                                {
+                                  "type": "text",
+                                  "text": "设 $c\\in A$，求证：$\\dfrac{c}{2+\\sqrt{3}}\\in A$；"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "part_1_3",
+                          "label": "3",
+                          "children": [
+                            {
+                              "type": "row",
+                              "layout": "stack",
+                              "gap": "normal",
+                              "items": [
+                                {
+                                  "type": "text",
+                                  "text": "证明：若 $x\\in A$，则 $x+\\dfrac{1}{x}$ 是偶数。"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "space",
+                      "height": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

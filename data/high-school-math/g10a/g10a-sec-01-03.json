@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "g10a-sec-01-03",
+    "title": "交集、并集",
+    "subtitle": "必修第一册 第1章 集合",
+    "courseId": "high-school-math",
+    "volumeId": "g10a",
+    "type": "sec",
+    "version": 1
+  },
+  "pages": [
+    {
+      "id": "page_d5af05f799",
+      "title": "第 1 页",
+      "layout": "stack",
+      "align": "center",
+      "valign": "top",
+      "items": [
+        {
+          "blockId": "block_2fd1bc4882",
+          "slot": "main",
+          "order": 0
+        }
+      ]
+    }
+  ],
+  "unifiedBlocks": [
+    {
+      "id": "block_2fd1bc4882",
+      "type": "text",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "本节内容待整理。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

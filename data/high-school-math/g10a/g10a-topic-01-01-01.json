@@ -1,0 +1,457 @@
+{
+  "meta": {
+    "id": "g10a-topic-01-01-01",
+    "title": "集合新定义",
+    "subtitle": "必修第一册 第1章 集合",
+    "courseId": "high-school-math",
+    "volumeId": "g10a",
+    "type": "topic",
+    "version": 1
+  },
+  "pages": [
+    {
+      "id": "page_3bdb08c514",
+      "title": "第 1 页",
+      "layout": "stack",
+      "align": "center",
+      "valign": "top",
+      "items": [
+        {
+          "blockId": "block_9df6be7431",
+          "slot": "main",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "page_00b30f0b2a",
+      "title": "第 2 页",
+      "layout": "stack",
+      "align": "center",
+      "valign": "top",
+      "items": [
+        {
+          "blockId": "block_5dece93d75",
+          "slot": "main",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "page_5a8dc16602",
+      "title": "第 3 页",
+      "layout": "stack",
+      "align": "center",
+      "valign": "top",
+      "items": [
+        {
+          "blockId": "block_54c2c73b85",
+          "slot": "main",
+          "order": 0
+        }
+      ]
+    }
+  ],
+  "unifiedBlocks": [
+    {
+      "id": "block_9df6be7431",
+      "type": "text",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "新定义的本质就看检验学生对已学过知识是否真的理解，只有对知识本身理解足够透彻才能避免陷入题海战术。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_5dece93d75",
+      "type": "example",
+      "title": "集合新定义",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "用 $C(A)$ 表示非空集合 $A$ 中的元素个数，定义 $A*B=\\begin{cases}C(A)-C(B),&C(A)\\ge C(B),\\\\C(B)-C(A),&C(A)<C(B),\\end{cases}$ 若 $A=\\set{1,2}$，$B=\\set{x}{(x^2+ax)(x^2+ax+2)=0}$，且 $A*B=1$，设实数 $a$ 的所有可能取值组成的集合是 $S$，则 $C(S)$ 等于($\\quad$)"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "choices",
+              "columns": 4,
+              "items": [
+                {
+                  "label": "A",
+                  "text": "$1$"
+                },
+                {
+                  "label": "B",
+                  "text": "$3$"
+                },
+                {
+                  "label": "C",
+                  "text": "$5$"
+                },
+                {
+                  "label": "D",
+                  "text": "$7$"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_54c2c73b85",
+      "type": "practice",
+      "title": "课堂练习",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "24-25高一下·湖南·期中"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "置换是抽象代数的一种基本变换，对于有序数组 $M:\\set{m_1,m_2,m_3}$，有序数组 $N:\\set{n_1,n_2,n_3}$，定义“间距置换”：$n_1=\\abs{m_1-m_2}$，$n_2=\\abs{m_2-m_3}$，$n_3=\\abs{m_3-m_1}$。已知有序数组 $T:\\set{x,y,z}$，经过一次“间距置换”后得到新的有序数组 $S:\\set{a,3,b}(a\\le b)$，且 $S$ 中所有数之和为 $2025$，则 $\\dfrac{a}{b}$ 的值为($\\quad$)"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "choices",
+                      "columns": 4,
+                      "items": [
+                        {
+                          "label": "A",
+                          "text": "$\\dfrac{2019}{2025}$"
+                        },
+                        {
+                          "label": "B",
+                          "text": "$\\dfrac{2021}{2024}$"
+                        },
+                        {
+                          "label": "C",
+                          "text": "$\\dfrac{2021}{2023}$"
+                        },
+                        {
+                          "label": "D",
+                          "text": "$\\dfrac{2019}{2023}$"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "23-24高一上·江苏盐城·阶段检测"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "设集合 $A=\\set{1,2,3}$，$B=\\set{0,1,2,4}$，定义集合 $S=\\set{(a,b)}{a\\in A,b\\in B,a+b>ab}$，则集合 $S$ 中元素的个数是($\\quad$)"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "choices",
+                      "columns": 4,
+                      "items": [
+                        {
+                          "label": "A",
+                          "text": "$5$"
+                        },
+                        {
+                          "label": "B",
+                          "text": "$6$"
+                        },
+                        {
+                          "label": "C",
+                          "text": "$8$"
+                        },
+                        {
+                          "label": "D",
+                          "text": "$9$"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "21-22高一上·上海奉贤·期中"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "定义：若任意 $m,n\\in A$（$m,n$ 可以相等），都有 $1+mn\\ne0$，则集合 $B=\\set{x}{x=\\dfrac{m+n}{1+mn},m,n\\in A}$ 称为集合 $A$ 的生成集。"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "parts",
+                      "columns": 1,
+                      "labelStyle": "(1)",
+                      "items": [
+                        {
+                          "id": "part_1_1",
+                          "label": "1",
+                          "children": [
+                            {
+                              "type": "row",
+                              "layout": "stack",
+                              "gap": "normal",
+                              "items": [
+                                {
+                                  "type": "text",
+                                  "text": "{\"text\":\"求集合 $A=\\\\set{3,4}$ 的生成集 $B$；\"}"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "part_1_2",
+                          "label": "2",
+                          "children": [
+                            {
+                              "type": "row",
+                              "layout": "stack",
+                              "gap": "normal",
+                              "items": [
+                                {
+                                  "type": "text",
+                                  "text": "{\"text\":\"若集合 $A=\\\\set{a,2}$，$A$ 的生成集为 $B$，$B$ 的元素个数为 $2$ 个，求实数 $a$ 的值。\"}"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "space",
+                      "height": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "2023高一下·北京·学业考试"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "已知数集 $A$ 含有 $n(n\\in \\mathbf{N}^{*})$ 个元素，定义集合 $A^{*}=\\set{x+y}{x,y\\in A}$。"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "parts",
+                      "columns": 1,
+                      "labelStyle": "(1)",
+                      "items": [
+                        {
+                          "id": "part_1_1",
+                          "label": "1",
+                          "children": [
+                            {
+                              "type": "row",
+                              "layout": "stack",
+                              "gap": "normal",
+                              "items": [
+                                {
+                                  "type": "text",
+                                  "text": "{\"text\":\"若 $A=\\\\set{1,2,3}$，写出 $A^{*}$；\"}"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "part_1_2",
+                          "label": "2",
+                          "children": [
+                            {
+                              "type": "row",
+                              "layout": "stack",
+                              "gap": "normal",
+                              "items": [
+                                {
+                                  "type": "text",
+                                  "text": "{\"text\":\"写出一个集合 $A$，使得 $A=A^{*}$；\"}"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "part_1_3",
+                          "label": "3",
+                          "children": [
+                            {
+                              "type": "row",
+                              "layout": "stack",
+                              "gap": "normal",
+                              "items": [
+                                {
+                                  "type": "text",
+                                  "text": "{\"text\":\"当 $n=4$ 时，是否存在集合 $A$，使得 $A^{*}=\\\\set{2,3,4,6,7,8,10}$？若存在，写出一个符合条件的集合 $A$；若不存在，说明理由。\"}"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "space",
+                      "height": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

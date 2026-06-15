@@ -1,0 +1,39 @@
+{
+  "id": "junior-school-math",
+  "title": "初中数学",
+  "stage": "初中",
+  "subject": "数学",
+  "volumes": [
+    {
+      "id": "g7a",
+      "title": "初一上册",
+      "contentIds": []
+    },
+    {
+      "id": "g7b",
+      "title": "初一下册",
+      "contentIds": []
+    },
+    {
+      "id": "g8a",
+      "title": "初二上册",
+      "contentIds": []
+    },
+    {
+      "id": "g8b",
+      "title": "初二下册",
+      "contentIds": []
+    },
+    {
+      "id": "g9a",
+      "title": "初三上册",
+      "contentIds": []
+    },
+    {
+      "id": "g9b",
+      "title": "初三下册",
+      "contentIds": []
+    }
+  ],
+  "contents": []
+}

@@ -1,0 +1,1033 @@
+{
+  "meta": {
+    "id": "g10a-sec-01-02",
+    "title": "子集、全集、补集",
+    "subtitle": "必修第一册 第1章 集合",
+    "courseId": "high-school-math",
+    "volumeId": "g10a",
+    "type": "sec",
+    "version": 1
+  },
+  "pages": [
+    {
+      "id": "page_20d15109e6",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_356346628a",
+          "slot": "main",
+          "order": 0
+        },
+        {
+          "blockId": "block_6d22c7f29a",
+          "slot": "main",
+          "order": 1
+        },
+        {
+          "blockId": "block_ef750b9e24",
+          "slot": "main",
+          "order": 2
+        }
+      ],
+      "title": "第 1 页",
+      "align": "center",
+      "valign": "top"
+    },
+    {
+      "id": "page_b698de96a0",
+      "layout": "stack",
+      "items": [
+        {
+          "blockId": "block_054e49d8ef",
+          "slot": "main",
+          "order": 0
+        }
+      ],
+      "title": "第 2 页",
+      "align": "center",
+      "valign": "top"
+    }
+  ],
+  "unifiedBlocks": [
+    {
+      "id": "block_356346628a",
+      "type": "definition",
+      "title": "子集",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_6d22c7f29a",
+      "type": "warning",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "“属于 $\\in$”描述的是元素与集合的关系；“包含于 $\\subseteq$”描述的是集合与集合的关系。例如 $a\\in\\set{a}$，而 $\\set{a}\\subseteq\\set{a,b}$。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_ef750b9e24",
+      "type": "tip",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "判断 $A\\subseteq B$ 时，重点是看 $A$ 中的每一个元素是否都在 $B$ 中；只要找到一个 $A$ 中元素不属于 $B$，就能说明 $A$ 不是 $B$ 的子集。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_054e49d8ef",
+      "type": "example",
+      "title": "子集的定义",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "已知集合 $M$ 满足 $\\set{1,2}\\subseteq M\\subseteq \\set{1,2,3,4}$，那么这样的集合 $M$ 的个数为______。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_b201a62404",
+      "type": "property",
+      "title": "子集的基本性质",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_73deb823ba",
+      "type": "tip",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "“如果 $A=B$，那么 $A\\subseteq B$ 且 $B\\subseteq A$”，这条性质用来证明集合相等。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_a1af99e283",
+      "type": "example",
+      "title": "根据子集性质判断集合相等",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "已知集合 $A=\\set{x}{0<x-a\\le5}$，$B=\\set{x}{-\\dfrac{a}{2}<x\\le6}$。"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "parts",
+              "columns": 1,
+              "labelStyle": "(1)",
+              "items": [
+                {
+                  "id": "part_1_1",
+                  "label": "1",
+                  "children": [
+                    {
+                      "type": "row",
+                      "layout": "stack",
+                      "gap": "normal",
+                      "items": [
+                        {
+                          "type": "text",
+                          "text": "若 $A\\subseteq B$，求 $a$ 的取值范围；"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "part_1_2",
+                  "label": "2",
+                  "children": [
+                    {
+                      "type": "row",
+                      "layout": "stack",
+                      "gap": "normal",
+                      "items": [
+                        {
+                          "type": "text",
+                          "text": "若 $B\\subseteq A$，求 $a$ 的取值范围；"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "part_1_3",
+                  "label": "3",
+                  "children": [
+                    {
+                      "type": "row",
+                      "layout": "stack",
+                      "gap": "normal",
+                      "items": [
+                        {
+                          "type": "text",
+                          "text": "集合 $A$ 与 $B$ 能够相等？若能，求出 $a$ 的值，若不能，请说明理由。"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_00e56630a3",
+      "type": "definition",
+      "title": "真子集",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_d42894a15b",
+      "type": "warning",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "真子集比子集多了一个条件：两个集合不能相等。也就是说，$A\\subsetneqq B$ 要同时满足 $A\\subseteq B$ 和 $A\\ne B$。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_5598f62adc",
+      "type": "example",
+      "title": "真子集的定义",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "满足条件 $\\set{4,5}\\subsetneqq M\\subseteq \\set{1,2,3,4,5}$ 的集合 $M$ 的个数是($\\quad$)"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "choices",
+              "columns": 4,
+              "items": [
+                {
+                  "label": "A",
+                  "text": "$5$"
+                },
+                {
+                  "label": "B",
+                  "text": "$6$"
+                },
+                {
+                  "label": "C",
+                  "text": "$7$"
+                },
+                {
+                  "label": "D",
+                  "text": "$8$"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_4a57b8a5de",
+      "type": "text",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "table",
+              "table": {
+                "title": "集合元素个数与子集个数的关系",
+                "columns": [
+                  {
+                    "id": "c1",
+                    "header": "集合",
+                    "width": "220px"
+                  },
+                  {
+                    "id": "c2",
+                    "header": "子集"
+                  },
+                  {
+                    "id": "c3",
+                    "header": "子集个数",
+                    "width": "180px"
+                  }
+                ],
+                "rows": [
+                  {
+                    "id": "r1"
+                  },
+                  {
+                    "id": "r2"
+                  },
+                  {
+                    "id": "r3"
+                  },
+                  {
+                    "id": "r4"
+                  },
+                  {
+                    "id": "r5"
+                  },
+                  {
+                    "id": "r6"
+                  }
+                ],
+                "cells": [
+                  {
+                    "id": "cell-r1-c1",
+                    "row": "r1",
+                    "column": "c1",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$\\set{a}$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r1-c2",
+                    "row": "r1",
+                    "column": "c2",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$\\emptyset$，$\\set{a}$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r1-c3",
+                    "row": "r1",
+                    "column": "c3",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$2$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r2-c1",
+                    "row": "r2",
+                    "column": "c1",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$\\set{a, b}$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r2-c2",
+                    "row": "r2",
+                    "column": "c2",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$\\emptyset$，$\\set{a}$，$\\set{b}$，$\\set{a, b}$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r2-c3",
+                    "row": "r2",
+                    "column": "c3",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$4$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r3-c1",
+                    "row": "r3",
+                    "column": "c1",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$\\set{a, b, c}$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r3-c2",
+                    "row": "r3",
+                    "column": "c2",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$\\emptyset$，$\\set{a}$，$\\set{b}$，$\\set{c}$，$\\set{a,b}$，$\\set{a, c}$，$\\set{b, c}$，$\\set{a,b,c}$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r3-c3",
+                    "row": "r3",
+                    "column": "c3",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$8$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r4-c1",
+                    "row": "r4",
+                    "column": "c1",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$\\set{a,b,c,d}$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r4-c2",
+                    "row": "r4",
+                    "column": "c2",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$ \\cdots $"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r4-c3",
+                    "row": "r4",
+                    "column": "c3",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$16$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r5-c1",
+                    "row": "r5",
+                    "column": "c1",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$\\set{a,b,c,d,e}$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r5-c2",
+                    "row": "r5",
+                    "column": "c2",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$\\cdots$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r5-c3",
+                    "row": "r5",
+                    "column": "c3",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$32$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r6-c1",
+                    "row": "r6",
+                    "column": "c1",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$\\set{a_1, a_2, \\cdots a_n}$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r6-c2",
+                    "row": "r6",
+                    "column": "c2",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$\\cdots$"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cell-r6-c3",
+                    "row": "r6",
+                    "column": "c3",
+                    "children": [
+                      {
+                        "type": "row",
+                        "layout": "stack",
+                        "gap": "normal",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "$2^n$"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_51248a2672",
+      "type": "tip",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_c99937a0fd",
+      "type": "definition",
+      "title": "补集",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_a166490af5",
+      "type": "tip",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "求补集时必须先看清楚“在哪个集合中补”。同一个集合 $A$，放在不同的全集或参照集合中，补集可能不同。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_38381ecbef",
+      "type": "definition",
+      "title": "全集",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_22b81b7039",
+      "type": "property",
+      "title": "补集的基本认识",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_6ce2fdb7d4",
+      "type": "example",
+      "title": "求有限集中的补集",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "例题内容待补充。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_01df619c5f",
+      "type": "example",
+      "title": "在数轴上表示集合及其补集",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "例题内容待补充。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_ac76c37c37",
+      "type": "warning",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "text",
+              "text": "在数轴上表示补集时，要特别注意端点是否包含：原集合包含端点，补集通常不包含该端点；原集合不包含端点，补集通常包含该端点。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block_faa20d7d49",
+      "type": "practice",
+      "title": "课堂练习",
+      "children": [
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "待补充"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "判断集合之间的包含关系。"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "待补充"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "写出给定集合的所有子集。"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "待补充"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "辨析 $\\in$、$\\subseteq$、$\\subsetneqq$ 的使用。"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "待补充"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "在有限全集中求补集。"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "layout": "stack",
+          "gap": "normal",
+          "items": [
+            {
+              "type": "group",
+              "children": [
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "待补充"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "在实数全集中求区间的补集。"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "layout": "stack",
+                  "gap": "normal",
+                  "items": [
+                    {
+                      "type": "space",
+                      "height": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
